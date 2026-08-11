@@ -44,7 +44,7 @@ const cards = [
 
     {
         id: 7,
-        name: "Sad cat",
+        name: "Sad Cat",
         rarity: "Legendary",
         image: "images/card7.webp"
     },
@@ -100,7 +100,7 @@ const cards = [
 
     {
         id: 15,
-        name: "Crying man",
+        name: "Crying Man",
         rarity: "Rare",
         image: "images/card15.webp"
     },
@@ -142,7 +142,7 @@ const cards = [
 
     {
         id: 21,
-        name: "IshowSpeed smiling",
+        name: "IshowSpeed Smiling",
         rarity: "Rare",
         image: "images/card21.webp"
     },
@@ -191,7 +191,7 @@ const cards = [
 
     {
         id: 28,
-        name: "Zazu cat",
+        name: "Zazu Cat",
         rarity: "Rare",
         image: "images/card28.jpg"
     },
@@ -289,7 +289,7 @@ const cards = [
 
     {
         id: 42,
-        name: "Are you sure about that?",
+        name: "Are you sure about that",
         rarity: "Legendary",
         image: "images/card42.png"
     },

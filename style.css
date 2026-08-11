@@ -115,7 +115,7 @@ main {
 }
 
 .generate-btn:disabled {
-    background: #444;
+    background: #4c4c4c;
 
     color: #888;
 
