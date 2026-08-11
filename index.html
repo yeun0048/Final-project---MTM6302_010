@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>🃏 Meme Card Collection</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🃏 Meme Card Collection</h1>
+
+        <nav>
+
+            <button id="carddrawBtn">
+                Card Draw
+            </button>
+
+            <button id="collectionBtn">
+                My Collection
+                (<span id="collectionCount">0</span>)
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+        
+
+        <section id="carddraw">
+
+            <div class="intro">
+
+                <h2>
+                    Card Draw
+                </h2>
+
+                <p>
+                    Draw 6 random cards.
+                </p>
+
+                <button
+                    id="generateBtn"
+                    class="generate-btn"
+                >
+                    Open card pack
+                </button>
+
+            </div>
+
+
+            <div
+                id="cardGrid"
+                class="card-grid"
+            ></div>
+
+
+            <div class="probability-section">
+
+                <h2>
+                    Drop Rates
+                </h2>
+
+                <table class="probability-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>Rarity</th>
+                            <th>Probability</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td class="common-text">
+                                Common
+                            </td>
+
+                            <td>
+                                70%
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="rare-text">
+                                Rare
+                            </td>
+
+                            <td>
+                                20%
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="epic-text">
+                                Epic
+                            </td>
+
+                            <td>
+                                7%
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="legendary-text">
+                                Legendary
+                            </td>
+
+                            <td>
+                                2%
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="mythical-text">
+                                Mythical
+                            </td>
+
+                            <td>
+                                1%
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <section
+            id="collection"
+            class="hidden"
+        >
+
+            <div class="collection-header">
+
+                <h2>
+                    My Collection
+                </h2>
+
+                <p>
+                    Cards you have saved.
+                </p>
+
+            </div>
+
+
+            <div
+                id="collectionGrid"
+                class="card-grid"
+            ></div>
+
+
+            <p id="emptyMessage">
+                You haven't saved any cards yet.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
